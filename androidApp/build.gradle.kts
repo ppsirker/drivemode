@@ -56,5 +56,12 @@ dependencies {
     implementation("io.coil-kt:coil-compose:2.3.0")
     implementation("com.squareup.retrofit2:retrofit:2.11.0")
     implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    val roomVersion = "2.7.0-alpha13"
+
+    //noinspection UseTomlInstead
+    implementation("androidx.room:room-runtime:$roomVersion")
+    implementation("androidx.room:room-ktx:$roomVersion")
+    kapt("androidx.room:room-compiler:$roomVersion")
+    implementation("androidx.room:room-paging:$roomVersion")
 
 }
