@@ -2,6 +2,7 @@
 
 package dev.drivemode.techtest.android
 
+import android.app.Application
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -49,12 +50,15 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import coil.compose.rememberImagePainter
+import dagger.hilt.android.AndroidEntryPoint
+import dagger.hilt.android.HiltAndroidApp
 import dev.drivemode.techtest.BookModel
 import dev.drivemode.techtest.DetailModel
-import dev.drivemode.techtest.DetailViewModel
-import dev.drivemode.techtest.SearchViewModel
+import dev.drivemode.techtest.android.viewmodel.DetailViewModel
+import dev.drivemode.techtest.android.viewmodel.SearchViewModel
 import kotlinx.coroutines.launch
 
+@AndroidEntryPoint
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -236,3 +240,8 @@ internal fun DetailScreen(
         }
     }
 }
+
+@HiltAndroidApp
+class MyApplication:Application()
+
+

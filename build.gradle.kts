@@ -5,4 +5,6 @@ plugins {
     alias(libs.plugins.kotlinAndroid).apply(false)
     alias(libs.plugins.kotlinMultiplatform).apply(false)
     alias(libs.plugins.kotlinSerialization).apply(false)
+    id("com.google.dagger.hilt.android") version "2.51.1" apply false
+
 }
